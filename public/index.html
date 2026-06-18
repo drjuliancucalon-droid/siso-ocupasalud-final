@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SISO - Sistema de Salud Ocupacional</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>if(window.pdfjsLib) window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- SISO CONFIG — FASE 2: Credenciales Supabase + Service Role Key para super_admin -->
+    <!-- ⚠️  En producción: reemplazar sbServiceKey con la clave real desde el servidor -->
+    <!-- La sbServiceKey permite al super_admin crear organizaciones nuevas desde la app -->
+    <script>
+      window.__SISO_CONFIG = {
+        sbUrl: "https://morlvrofvzrlekkqxglc.supabase.co",
+        sbKey: "sb_publishable_ZFMNDq1HMsBqrvhtREydiA_AT4lKyg_",
+        sbServiceKey: "",
+        cloudinaryCloud: "dsh8xud2s",
+        cloudinaryPreset: "siso_unsigned",
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
